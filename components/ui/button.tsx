@@ -9,12 +9,10 @@ const buttonVariants = cva(
     variants: {
       variant: {
         default:
-          "bg-gradient-to-r from-gold-light to-gold text-background hover:shadow-[0_0_30px_rgba(212,168,83,0.4)] hover:scale-105",
+          "bg-gradient-to-r from-gold-light to-gold text-background hover:shadow-[0_0_30px_rgba(207,207,207,0.4)] hover:scale-105",
         outline:
           "border border-gold/40 bg-transparent text-gold hover:bg-gold/10 hover:border-gold",
         ghost: "text-foreground hover:bg-white/5",
-        whatsapp:
-          "bg-[#25D366] text-white hover:bg-[#20bd5a] hover:scale-105 hover:shadow-[0_0_30px_rgba(37,211,102,0.4)]",
       },
       size: {
         default: "h-11 px-6 py-2",

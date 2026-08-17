@@ -18,14 +18,14 @@ export default function OpenGraphImage() {
           flexDirection: "column",
           alignItems: "center",
           justifyContent: "center",
-          background: "linear-gradient(135deg, #0a0a0a 0%, #1a1510 50%, #0a0a0a 100%)",
+          background: "linear-gradient(135deg, #0a0a0a 0%, #141414 50%, #0a0a0a 100%)",
           fontFamily: "system-ui, sans-serif",
         }}
       >
         <div
           style={{
             fontSize: 28,
-            color: "#d4a853",
+            color: "#cfcfcf",
             letterSpacing: "0.2em",
             textTransform: "uppercase",
             marginBottom: 16,
@@ -49,7 +49,7 @@ export default function OpenGraphImage() {
         <div
           style={{
             fontSize: 32,
-            color: "#d4a853",
+            color: "#cfcfcf",
             marginTop: 24,
           }}
         >
@@ -63,7 +63,7 @@ export default function OpenGraphImage() {
             color: "#a3a3a3",
           }}
         >
-          {siteMeta.gym} · WhatsApp {siteMeta.whatsappDisplay}
+          {siteMeta.gym} · {siteMeta.phoneDisplay}
         </div>
       </div>
     ),

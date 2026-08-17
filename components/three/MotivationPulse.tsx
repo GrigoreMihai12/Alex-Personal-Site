@@ -22,9 +22,8 @@ export function MotivationPulse({ scrollProgress }: MotivationPulseProps) {
       lightRef.current.intensity = intensity + Math.sin(time * 1.2) * 0.08;
       lightRef.current.position.x = Math.sin(time * 0.3) * 3 + scroll * 2;
       lightRef.current.position.y = 2 + Math.cos(time * 0.25) * 1.5;
-      const r = lerp(0.96, 0.91, progress);
-      const g = lerp(0.78, 0.66, gym);
-      lightRef.current.color.setRGB(r, g, 0.26);
+      const v = lerp(0.85, 0.72, progress);
+      lightRef.current.color.setRGB(v, v, v);
     }
 
     if (ambientRef.current) {
@@ -35,8 +34,8 @@ export function MotivationPulse({ scrollProgress }: MotivationPulseProps) {
   return (
     <>
       <ambientLight ref={ambientRef} intensity={0.15} />
-      <pointLight ref={lightRef} position={[2, 3, 6]} intensity={0.5} color="#f5c842" />
-      <pointLight position={[-4, -2, 4]} intensity={0.15} color="#e87a2e" />
+      <pointLight ref={lightRef} position={[2, 3, 6]} intensity={0.5} color="#cfcfcf" />
+      <pointLight position={[-4, -2, 4]} intensity={0.15} color="#9a9a9a" />
     </>
   );
 }

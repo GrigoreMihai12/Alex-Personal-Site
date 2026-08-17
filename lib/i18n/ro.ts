@@ -88,7 +88,7 @@ export const ro: LocaleContent = {
       sessions: 8,
       price: 300,
       currency: "lei",
-      features: ["Plan alimentar inclus", "Antrenamente personalizate", "Suport WhatsApp"],
+      features: ["Plan alimentar inclus", "Antrenamente personalizate", "Suport între ședințe"],
       popular: false,
     },
     {
@@ -98,7 +98,7 @@ export const ro: LocaleContent = {
       features: [
         "Plan alimentar inclus",
         "Antrenamente personalizate",
-        "Suport WhatsApp",
+        "Suport între ședințe",
         "Evaluare progres lunară",
       ],
       popular: true,
@@ -110,7 +110,7 @@ export const ro: LocaleContent = {
       features: [
         "Plan alimentar inclus",
         "Antrenamente personalizate",
-        "Suport WhatsApp",
+        "Suport între ședințe",
         "Evaluare progres lunară",
         "Prioritate la programări",
       ],
@@ -144,6 +144,23 @@ export const ro: LocaleContent = {
       title: "+10 kg masă musculară",
       description: "De la 43 kg la 53 kg în 5 luni — corp armonios și puternic.",
       metric: "+10 kg",
+    },
+  ],
+  testimonials: [
+    {
+      name: "Maria",
+      text: "La 55 de ani credeam că e târziu. Alex m-a convins de contrariu — am slăbit 20 de kg într-un an, fără să mă simt înfometată, și am mai multă energie decât aveam la 40.",
+      rating: 5,
+    },
+    {
+      name: "Andrei",
+      text: "Am venit fără experiență. În 6 luni am ajuns de la 60 kg la 130 kg la împins. Alex explică totul clar și nu te lasă să abandonezi.",
+      rating: 5,
+    },
+    {
+      name: "Ioana",
+      text: "Eram la 43 kg și nu știam de unde să încep. Planul alimentar plus antrenamentele m-au adus la 53 kg, cu un corp pe care în sfârșit îl recunosc.",
+      rating: 5,
     },
   ],
   faq: [
@@ -215,24 +232,20 @@ export const ro: LocaleContent = {
         "Fiecare transformare e unică. Iată câteva rezultate de care sunt cel mai mândru.",
       beforeAfterTitle: "Transformări Before & After",
       beforeAfterText:
-        "Transformări reale — în curând. Lucrez la colectarea permisiunilor clienților pentru a putea împărtăși rezultatele vizuale.",
+        "Transformări reale ale clienților. Fețele sunt protejate pentru confidențialitate.",
       comingSoon: "În curând",
     },
     gallery: {
-      label: "Galerie",
-      title: "Antrenamente în acțiune",
-      description: "Imagini și momente din sala de antrenament.",
-      comingSoon: "În curând",
-      footnote: "Poze profesionale — vor fi adăugate în curând",
+      label: "Antrenor",
+      title: "Alex în sală",
+      description:
+        "Portrete din 18GYM Park Lake — disciplină, focus, prezență.",
     },
     testimonials: {
       label: "Testimoniale",
       title: "Ce spun clienții",
-      descriptionPlaceholder:
-        "Testimoniale reale — în curând.",
       description:
         "Experiențe reale de la clienți care și-au atins obiectivele.",
-      placeholderText: "Testimonial în pregătire",
     },
     location: {
       label: "Locație",
@@ -263,10 +276,6 @@ export const ro: LocaleContent = {
     nav: {
       openMenu: "Deschide meniul",
       closeMenu: "Închide meniul",
-    },
-    whatsapp: {
-      ariaLabel: "Contactează pe WhatsApp",
-      message: "Bună! Aș dori să aflu mai multe despre antrenamentele tale.",
     },
   },
 };

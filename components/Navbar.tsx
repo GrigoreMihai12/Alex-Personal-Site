@@ -48,10 +48,15 @@ export function Navbar() {
             e.preventDefault();
             window.scrollTo({ top: 0, behavior: "smooth" });
           }}
-          className="font-display text-lg font-bold uppercase tracking-wider md:text-2xl"
+          className="flex shrink-0 items-center"
+          aria-label="Alex Șinar"
         >
-          <span className="text-gradient-gold">Sinar</span>
-          <span className="text-foreground/80"> PT</span>
+          {/* eslint-disable-next-line @next/next/no-img-element */}
+          <img
+            src="/logo/logo-alex-sinar.svg"
+            alt="Alex Șinar"
+            className="h-10 w-auto max-w-[140px] md:h-12 md:max-w-none"
+          />
         </a>
 
         <ul className="hidden items-center gap-8 lg:flex">

@@ -88,7 +88,7 @@ export const en: LocaleContent = {
       sessions: 8,
       price: 300,
       currency: "RON",
-      features: ["Meal plan included", "Personalized workouts", "WhatsApp support"],
+      features: ["Meal plan included", "Personalized workouts", "Support between sessions"],
       popular: false,
     },
     {
@@ -98,7 +98,7 @@ export const en: LocaleContent = {
       features: [
         "Meal plan included",
         "Personalized workouts",
-        "WhatsApp support",
+        "Support between sessions",
         "Monthly progress review",
       ],
       popular: true,
@@ -110,7 +110,7 @@ export const en: LocaleContent = {
       features: [
         "Meal plan included",
         "Personalized workouts",
-        "WhatsApp support",
+        "Support between sessions",
         "Monthly progress review",
         "Priority booking",
       ],
@@ -144,6 +144,23 @@ export const en: LocaleContent = {
       title: "+10 kg muscle mass",
       description: "From 43 kg to 53 kg in 5 months — a strong, balanced physique.",
       metric: "+10 kg",
+    },
+  ],
+  testimonials: [
+    {
+      name: "Maria",
+      text: "At 55 I thought it was too late. Alex proved me wrong — I lost 20 kg in a year without feeling starved, and I have more energy than I did at 40.",
+      rating: 5,
+    },
+    {
+      name: "Andrei",
+      text: "I showed up with no experience. In 6 months I went from 60 kg to 130 kg on the bench. Alex explains everything clearly and doesn't let you quit.",
+      rating: 5,
+    },
+    {
+      name: "Ioana",
+      text: "I was 43 kg and didn't know where to start. The meal plan plus training got me to 53 kg, with a body I finally recognize.",
+      rating: 5,
     },
   ],
   faq: [
@@ -215,22 +232,19 @@ export const en: LocaleContent = {
         "Every transformation is unique. Here are some results I'm most proud of.",
       beforeAfterTitle: "Before & After Transformations",
       beforeAfterText:
-        "Real transformations — coming soon. I'm collecting client permissions to share visual results.",
+        "Real client transformations. Faces are protected for privacy.",
       comingSoon: "Coming soon",
     },
     gallery: {
-      label: "Gallery",
-      title: "Training in action",
-      description: "Photos and moments from the gym floor.",
-      comingSoon: "Coming soon",
-      footnote: "Professional photos — coming soon",
+      label: "Coach",
+      title: "Alex in the gym",
+      description:
+        "Portraits from 18GYM Park Lake — discipline, focus, presence.",
     },
     testimonials: {
       label: "Testimonials",
       title: "What clients say",
-      descriptionPlaceholder: "Real testimonials — coming soon.",
       description: "Real experiences from clients who reached their goals.",
-      placeholderText: "Testimonial coming soon",
     },
     location: {
       label: "Location",
@@ -260,10 +274,6 @@ export const en: LocaleContent = {
     nav: {
       openMenu: "Open menu",
       closeMenu: "Close menu",
-    },
-    whatsapp: {
-      ariaLabel: "Contact on WhatsApp",
-      message: "Hi! I'd like to find out more about your training sessions.",
     },
   },
 };

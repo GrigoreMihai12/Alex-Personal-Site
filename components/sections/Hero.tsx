@@ -53,7 +53,7 @@ export function Hero() {
           initial={{ opacity: 0, y: 30 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.8, delay: 0.45 }}
-          className="mt-6 flex flex-row items-center justify-center gap-2 sm:gap-4 md:mt-10"
+          className="mt-6 flex flex-wrap items-center justify-center gap-2 sm:gap-4 md:mt-10"
         >
           <Button variant="default" size="lg" onClick={scrollToContact}>
             {t.ui.hero.ctaContact}

@@ -1,7 +1,9 @@
 "use client";
 
+import Image from "next/image";
 import { motion } from "framer-motion";
 import { TrendingDown, TrendingUp, Zap, Scale } from "lucide-react";
+import { transformations } from "@/data/site";
 import { useLanguage } from "@/components/LanguageProvider";
 import { SectionHeading } from "@/components/SectionHeading";
 
@@ -68,7 +70,7 @@ export function Results() {
           viewport={{ once: true }}
           className="mt-8 md:mt-12"
         >
-          <div className="glass-card mx-auto max-w-2xl p-5 text-center md:p-10">
+          <div className="glass-card mx-auto max-w-3xl p-5 text-center md:p-10">
             <h3 className="font-display text-lg font-bold uppercase tracking-wide text-gold md:text-2xl">
               {t.ui.results.beforeAfterTitle}
             </h3>
@@ -76,14 +78,18 @@ export function Results() {
               {t.ui.results.beforeAfterText}
             </p>
             <div className="mt-5 grid grid-cols-2 gap-2 md:mt-8 md:gap-4">
-              {[1, 2].map((n) => (
+              {transformations.map((item) => (
                 <div
-                  key={n}
-                  className="flex aspect-[4/5] items-center justify-center rounded-lg border border-dashed border-gold/20 bg-white/[0.02] md:aspect-[3/4] md:rounded-xl"
+                  key={item.src}
+                  className="relative aspect-square overflow-hidden rounded-lg border border-gold/15 md:rounded-xl"
                 >
-                  <span className="text-[0.65rem] uppercase tracking-widest text-muted/50 md:text-xs">
-                    {t.ui.results.comingSoon}
-                  </span>
+                  <Image
+                    src={item.src}
+                    alt={item.alt}
+                    fill
+                    sizes="(min-width: 768px) 20vw, 45vw"
+                    className="object-cover"
+                  />
                 </div>
               ))}
             </div>

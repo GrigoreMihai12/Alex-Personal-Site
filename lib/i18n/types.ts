@@ -33,6 +33,11 @@ export interface LocaleContent {
     description: string;
     metric: string;
   }[];
+  testimonials: {
+    name: string;
+    text: string;
+    rating: number;
+  }[];
   faq: { question: string; answer: string }[];
   ui: {
     hero: {
@@ -74,15 +79,11 @@ export interface LocaleContent {
       label: string;
       title: string;
       description: string;
-      comingSoon: string;
-      footnote: string;
     };
     testimonials: {
       label: string;
       title: string;
-      descriptionPlaceholder: string;
       description: string;
-      placeholderText: string;
     };
     location: {
       label: string;
@@ -112,10 +113,6 @@ export interface LocaleContent {
     nav: {
       openMenu: string;
       closeMenu: string;
-    };
-    whatsapp: {
-      ariaLabel: string;
-      message: string;
     };
   };
 }

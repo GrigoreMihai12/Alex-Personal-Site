@@ -62,7 +62,7 @@ export function EnergySparks({ scrollProgress, count = 900 }: EnergySparksProps)
       </bufferGeometry>
       <pointsMaterial
         ref={materialRef}
-        color="#f5c842"
+        color="#cfcfcf"
         transparent
         opacity={0.7}
         size={0.05}

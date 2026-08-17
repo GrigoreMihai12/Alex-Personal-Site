@@ -34,7 +34,7 @@ export function FloorGrid({ scrollProgress }: FloorGridProps) {
   return (
     <gridHelper
       ref={gridRef}
-      args={[28, 40, "#d4a853", "#2a2218"]}
+      args={[28, 40, "#cfcfcf", "#1a1a1a"]}
       position={[0, -3.2, -2]}
     />
   );

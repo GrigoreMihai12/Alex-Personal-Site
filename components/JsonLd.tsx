@@ -17,7 +17,7 @@ export function JsonLd() {
         description: t.siteConfig.description,
         url: "https://alexsinar.ro",
         sameAs: [siteMeta.instagram],
-        telephone: `+${siteMeta.whatsapp}`,
+        telephone: `+${siteMeta.phone}`,
         address: {
           "@type": "PostalAddress",
           addressLocality: "Cluj-Napoca",
@@ -30,7 +30,7 @@ export function JsonLd() {
         name: `${siteMeta.name} — ${t.siteConfig.title}`,
         description: t.siteConfig.description,
         url: "https://alexsinar.ro",
-        telephone: `+${siteMeta.whatsapp}`,
+        telephone: `+${siteMeta.phone}`,
         address: {
           "@type": "PostalAddress",
           streetAddress: t.siteConfig.gymAddress,

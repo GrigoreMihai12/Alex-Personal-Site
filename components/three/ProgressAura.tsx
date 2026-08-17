@@ -53,21 +53,21 @@ export function ProgressAura({ scrollProgress }: ProgressAuraProps) {
     <group ref={groupRef}>
       <mesh ref={ringRef} rotation={[Math.PI / 2, 0, 0]}>
         <torusGeometry args={[3.2, 0.04, 16, 100, Math.PI * 1.35]} />
-        <meshBasicMaterial color="#f5c842" transparent opacity={0.4} />
+        <meshBasicMaterial color="#cfcfcf" transparent opacity={0.4} />
       </mesh>
       <mesh rotation={[Math.PI / 2, 0, Math.PI * 0.15]}>
         <torusGeometry args={[2.6, 0.025, 12, 80, Math.PI * 1.1]} />
-        <meshBasicMaterial color="#e87a2e" transparent opacity={progress * 0.3} wireframe />
+        <meshBasicMaterial color="#9a9a9a" transparent opacity={progress * 0.3} wireframe />
       </mesh>
       <lineSegments geometry={streaks}>
-        <lineBasicMaterial color="#f5c842" transparent opacity={progress * 0.35} />
+        <lineBasicMaterial color="#cfcfcf" transparent opacity={progress * 0.35} />
       </lineSegments>
       <points>
         <bufferGeometry>
           <bufferAttribute attach="attributes-position" args={[riseParticles, 3]} count={120} />
         </bufferGeometry>
         <pointsMaterial
-          color="#f5c842"
+          color="#cfcfcf"
           size={0.06}
           transparent
           opacity={progress * 0.5}

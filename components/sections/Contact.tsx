@@ -22,48 +22,48 @@ export function Contact() {
           initial={{ opacity: 0, y: 30 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
-          className="mx-auto grid max-w-3xl grid-cols-3 gap-2 md:gap-6"
+          className="mx-auto grid max-w-3xl grid-cols-1 gap-3 sm:grid-cols-3 sm:gap-2 md:gap-6"
         >
-          <div className="glass-card p-3 text-center md:p-8">
+          <div className="glass-card p-5 text-center sm:p-3 md:p-8">
             <div className="mx-auto mb-2 inline-flex rounded-lg bg-gold/10 p-2 md:mb-4 md:rounded-xl md:p-3">
-              <Phone className="h-4 w-4 text-gold md:h-6 md:w-6" />
+              <Phone className="h-5 w-5 text-gold sm:h-4 sm:w-4 md:h-6 md:w-6" />
             </div>
-            <h3 className="font-display text-[0.65rem] font-bold uppercase tracking-wide md:text-lg">
+            <h3 className="font-display text-sm font-bold uppercase tracking-wide sm:text-[0.65rem] md:text-lg">
               {t.ui.contact.phone}
             </h3>
             <a
-              href={`tel:+${siteMeta.whatsapp}`}
-              className="mt-1.5 block text-xs font-medium text-gold transition-colors hover:text-gold-light md:mt-3 md:text-lg"
+              href={`tel:+${siteMeta.phone}`}
+              className="mt-1.5 block text-base font-medium text-gold transition-colors hover:text-gold-light sm:text-xs md:mt-3 md:text-lg"
             >
-              {siteMeta.whatsappDisplay}
+              {siteMeta.phoneDisplay}
             </a>
           </div>
 
-          <div className="glass-card p-3 text-center md:p-8">
+          <div className="glass-card p-5 text-center sm:p-3 md:p-8">
             <div className="mx-auto mb-2 inline-flex rounded-lg bg-gold/10 p-2 md:mb-4 md:rounded-xl md:p-3">
-              <Instagram className="h-4 w-4 text-gold md:h-6 md:w-6" />
+              <Instagram className="h-5 w-5 text-gold sm:h-4 sm:w-4 md:h-6 md:w-6" />
             </div>
-            <h3 className="font-display text-[0.65rem] font-bold uppercase tracking-wide md:text-lg">
+            <h3 className="font-display text-sm font-bold uppercase tracking-wide sm:text-[0.65rem] md:text-lg">
               {t.ui.contact.instagram}
             </h3>
             <a
               href={siteMeta.instagram}
               target="_blank"
               rel="noopener noreferrer"
-              className="mt-1.5 block break-all text-xs text-gold transition-colors hover:text-gold-light md:mt-3 md:text-base"
+              className="mt-1.5 block break-all text-base text-gold transition-colors hover:text-gold-light sm:text-xs md:mt-3 md:text-base"
             >
               {siteMeta.instagramHandle}
             </a>
           </div>
 
-          <div className="glass-card p-3 text-center md:p-8">
+          <div className="glass-card p-5 text-center sm:p-3 md:p-8">
             <div className="mx-auto mb-2 inline-flex rounded-lg bg-gold/10 p-2 md:mb-4 md:rounded-xl md:p-3">
-              <MapPin className="h-4 w-4 text-gold md:h-6 md:w-6" />
+              <MapPin className="h-5 w-5 text-gold sm:h-4 sm:w-4 md:h-6 md:w-6" />
             </div>
-            <h3 className="font-display text-[0.65rem] font-bold uppercase tracking-wide md:text-lg">
+            <h3 className="font-display text-sm font-bold uppercase tracking-wide sm:text-[0.65rem] md:text-lg">
               {t.ui.contact.location}
             </h3>
-            <p className="mt-1.5 text-[0.65rem] leading-snug text-muted md:mt-3 md:text-sm md:leading-relaxed">
+            <p className="mt-1.5 text-sm leading-snug text-muted sm:text-[0.65rem] md:mt-3 md:text-sm md:leading-relaxed">
               {siteMeta.gym}
               <br />
               {t.siteConfig.location}

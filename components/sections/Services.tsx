@@ -41,7 +41,7 @@ export function Services() {
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true, margin: "-50px" }}
                 transition={{ duration: 0.5, delay: i * 0.1 }}
-                className="glass-card group relative overflow-hidden p-3.5 transition-all duration-300 hover:border-gold/30 hover:shadow-[0_0_40px_rgba(212,168,83,0.12)] md:p-8"
+                className="glass-card group relative overflow-hidden p-3.5 transition-all duration-300 hover:border-gold/30 hover:shadow-[0_0_40px_rgba(207,207,207,0.12)] md:p-8"
               >
                 <div className="absolute -right-4 -top-4 h-16 w-16 rounded-full bg-gold/5 transition-all group-hover:bg-gold/10 md:h-24 md:w-24" />
                 <div className="relative">

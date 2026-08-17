@@ -3,13 +3,13 @@
 @theme inline {
   --color-background: #0a0a0a;
   --color-foreground: #f5f5f5;
-  --color-gold: #d4a853;
-  --color-gold-light: #f5c842;
-  --color-gold-dark: #b8923f;
-  --color-orange: #e87a2e;
+  --color-gold: #cfcfcf;
+  --color-gold-light: #e8e8e8;
+  --color-gold-dark: #9a9a9a;
+  --color-orange: #b0b0b0;
   --color-muted: #a3a3a3;
   --color-card: rgba(255, 255, 255, 0.05);
-  --color-card-border: rgba(212, 168, 83, 0.15);
+  --color-card-border: rgba(207, 207, 207, 0.15);
   --font-display: var(--font-oswald);
   --font-body: var(--font-inter);
 }
@@ -47,23 +47,23 @@ body {
 }
 
 ::selection {
-  background: rgba(212, 168, 83, 0.35);
+  background: rgba(207, 207, 207, 0.35);
   color: #fff;
 }
 
 .glass-card {
   background: rgba(255, 255, 255, 0.04);
   backdrop-filter: blur(12px);
-  border: 1px solid rgba(212, 168, 83, 0.12);
+  border: 1px solid rgba(207, 207, 207, 0.12);
   border-radius: 1rem;
 }
 
 .gold-glow {
-  box-shadow: 0 0 40px rgba(212, 168, 83, 0.15);
+  box-shadow: 0 0 40px rgba(207, 207, 207, 0.15);
 }
 
 .text-gradient-gold {
-  background: linear-gradient(135deg, #f5c842 0%, #d4a853 50%, #b8923f 100%);
+  background: linear-gradient(135deg, #e8e8e8 0%, #cfcfcf 50%, #9a9a9a 100%);
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
   background-clip: text;
@@ -138,9 +138,9 @@ body {
 
 .fallback-bg {
   background:
-    radial-gradient(ellipse 70% 45% at 50% 20%, rgba(212, 168, 83, 0.12), transparent),
-    radial-gradient(ellipse 50% 35% at 70% 70%, rgba(232, 122, 46, 0.07), transparent),
-    linear-gradient(180deg, #0c0a08 0%, #0a0a0a 40%, #080808 100%);
+    radial-gradient(ellipse 70% 45% at 50% 20%, rgba(207, 207, 207, 0.1), transparent),
+    radial-gradient(ellipse 50% 35% at 70% 70%, rgba(176, 176, 176, 0.06), transparent),
+    linear-gradient(180deg, #111111 0%, #0a0a0a 40%, #080808 100%);
 }
 
 @keyframes float {
