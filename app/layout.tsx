@@ -72,7 +72,9 @@ export const metadata: Metadata = {
     canonical: "https://alexsinar.ro",
   },
   icons: {
-    icon: "/favicon.svg",
+    icon: [{ url: "/favicon.svg?v=2", type: "image/svg+xml" }],
+    shortcut: "/favicon.svg?v=2",
+    apple: "/favicon.svg?v=2",
   },
 };
 

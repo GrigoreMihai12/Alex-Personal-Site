@@ -136,13 +136,6 @@ body {
   }
 }
 
-.fallback-bg {
-  background:
-    radial-gradient(ellipse 70% 45% at 50% 20%, rgba(207, 207, 207, 0.1), transparent),
-    radial-gradient(ellipse 50% 35% at 70% 70%, rgba(176, 176, 176, 0.06), transparent),
-    linear-gradient(180deg, #111111 0%, #0a0a0a 40%, #080808 100%);
-}
-
 @keyframes float {
   0%,
   100% {
