@@ -33,11 +33,6 @@ export interface LocaleContent {
     description: string;
     metric: string;
   }[];
-  testimonials: {
-    name: string;
-    text: string;
-    rating: number;
-  }[];
   faq: { question: string; answer: string }[];
   ui: {
     hero: {
@@ -76,11 +71,6 @@ export interface LocaleContent {
       comingSoon: string;
     };
     gallery: {
-      label: string;
-      title: string;
-      description: string;
-    };
-    testimonials: {
       label: string;
       title: string;
       description: string;

@@ -146,23 +146,6 @@ export const ro: LocaleContent = {
       metric: "+10 kg",
     },
   ],
-  testimonials: [
-    {
-      name: "Maria",
-      text: "La 55 de ani credeam că e târziu. Alex m-a convins de contrariu — am slăbit 20 de kg într-un an, fără să mă simt înfometată, și am mai multă energie decât aveam la 40.",
-      rating: 5,
-    },
-    {
-      name: "Andrei",
-      text: "Am venit fără experiență. În 6 luni am ajuns de la 60 kg la 130 kg la împins. Alex explică totul clar și nu te lasă să abandonezi.",
-      rating: 5,
-    },
-    {
-      name: "Ioana",
-      text: "Eram la 43 kg și nu știam de unde să încep. Planul alimentar plus antrenamentele m-au adus la 53 kg, cu un corp pe care în sfârșit îl recunosc.",
-      rating: 5,
-    },
-  ],
   faq: [
     {
       question: "Cum funcționează prima ședință?",
@@ -240,12 +223,6 @@ export const ro: LocaleContent = {
       title: "Alex în sală",
       description:
         "Portrete din 18GYM Park Lake — disciplină, focus, prezență.",
-    },
-    testimonials: {
-      label: "Testimoniale",
-      title: "Ce spun clienții",
-      description:
-        "Experiențe reale de la clienți care și-au atins obiectivele.",
     },
     location: {
       label: "Locație",

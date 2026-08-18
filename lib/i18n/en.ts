@@ -146,23 +146,6 @@ export const en: LocaleContent = {
       metric: "+10 kg",
     },
   ],
-  testimonials: [
-    {
-      name: "Maria",
-      text: "At 55 I thought it was too late. Alex proved me wrong — I lost 20 kg in a year without feeling starved, and I have more energy than I did at 40.",
-      rating: 5,
-    },
-    {
-      name: "Andrei",
-      text: "I showed up with no experience. In 6 months I went from 60 kg to 130 kg on the bench. Alex explains everything clearly and doesn't let you quit.",
-      rating: 5,
-    },
-    {
-      name: "Ioana",
-      text: "I was 43 kg and didn't know where to start. The meal plan plus training got me to 53 kg, with a body I finally recognize.",
-      rating: 5,
-    },
-  ],
   faq: [
     {
       question: "How does the first session work?",
@@ -240,11 +223,6 @@ export const en: LocaleContent = {
       title: "Alex in the gym",
       description:
         "Portraits from 18GYM Park Lake — discipline, focus, presence.",
-    },
-    testimonials: {
-      label: "Testimonials",
-      title: "What clients say",
-      description: "Real experiences from clients who reached their goals.",
     },
     location: {
       label: "Location",
